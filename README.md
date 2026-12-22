@@ -24,5 +24,3 @@ C:\> _
 | [AKWF for E-mu & Akai](https://github.com/jenlun/akwf-samplers) | Ready-made sampler disk images | [v1.0](https://github.com/jenlun/akwf-samplers/releases/latest) |
 | [isosamp](https://github.com/jenlun/iso_to_samplers) · [sfm2samp](https://github.com/jenlun/sfm_to_samplers) | Sample CDs and SFM packs → E6400 / S6000 | Source |
 | [Rolling Takes](https://jenlun.github.io/rolling-takes-support/) | Always-on multitrack recorder for the Mac | Support |
-
-Gear on the desk: E-mu E6400 Ultra · Akai S6000 · Elektron Digitakt · ZuluSCSI
