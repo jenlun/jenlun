@@ -1,4 +1,4 @@
-### Hi, I'm Jens 🎹
+### Hi. 🎹
 
 I make music, and I write software to help me make music. With gear from the 90s, usually.
 Stockholm, Sweden · **[jenlun.github.io](https://jenlun.github.io)**
