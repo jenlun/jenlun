@@ -3,20 +3,8 @@
 I make music, and I write software to help me make music. With gear from the 90s, usually.
 Stockholm, Sweden · **[jenlun.github.io](https://jenlun.github.io)**
 
-```
-C:\> dir \music
-SPG-REMK  APP   MIDI sequencer        Sequencer Plus Gold 4.x, remade for macOS
-CW2DAW    EXE   Cakewalk rescue       .wrk/.bun → DAWproject + MIDI
-SFM-PLAY  AU    Drum instrument       Samples From Mars kits, standalone + Audio Unit
-SFM2SAMP  PY    SFM → E-mu/Akai       Melodic packs as E4B banks and AKP programs
-ISOSAMP   PY    Sample CD sorter      Akai/E-mu/Roland CDs → E6400 + S6000 disk images
-AKWF      HDA   Waveform banks        4,358 single cycles for the E6400 and S6000
-DT-SOUND  PY    Digitakt banks        Drum WAVs → Elektron Digitakt .dtsnd
-ROLLTAKE  APP   Always-on recorder    Never miss a take (macOS menu bar)
-C:\> _
-```
 
-| Project | What it does | Get it |
+| Project | What is it? | Get i! |
 |---|---|---|
 | [SPG Remake](https://github.com/jenlun/spg-remake) | Keyboard-driven MIDI sequencer for macOS | [v0.3.0 .dmg](https://github.com/jenlun/spg-remake/releases/latest) |
 | [cw2daw](https://github.com/jenlun/cw2daw) | Convert old Cakewalk projects | [v0.1.1](https://github.com/jenlun/cw2daw/releases/latest) |
