@@ -6,7 +6,7 @@ Stockholm, Sweden · **[jenlun.github.io](https://jenlun.github.io)**
 
 | Project | What is it? | Get i! |
 |---|---|---|
-| [SPG Remake](https://github.com/jenlun/spg-remake) | Keyboard-driven MIDI sequencer for macOS | [v0.3.0 .dmg](https://github.com/jenlun/spg-remake/releases/latest) |
+| [SPG Remake](https://github.com/jenlun/spg-remake) | Voyetra sequencer for macOS | [v0.3.0 .dmg](https://github.com/jenlun/spg-remake/releases/latest) |
 | [cw2daw](https://github.com/jenlun/cw2daw) | Convert old Cakewalk projects | [v0.1.1](https://github.com/jenlun/cw2daw/releases/latest) |
 | [SFM Player](https://github.com/jenlun/sfm-player) | Drum instrument + Audio Unit (JUCE) | [v0.1.2 .pkg](https://github.com/jenlun/sfm-player/releases/latest) |
 | [AKWF for E-mu & Akai](https://github.com/jenlun/akwf-samplers) | Ready-made sampler disk images | [v1.0](https://github.com/jenlun/akwf-samplers/releases/latest) |
